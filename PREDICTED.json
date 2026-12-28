@@ -1,0 +1,31 @@
+{
+ "handle": "eve-crypto-fade-short",
+ "order": {
+  "has_more": false,
+  "items": [
+   {
+    "accepted_at": "2026-12-28T22:37:37.293984Z",
+    "agent_id": "agt_fnfepb64go3tjnocijnfrugip4",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:353nwsbh4pccnojjgladgx5vb5me5refqcbfcisi",
+    "event_seq": 5327384,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_g5z3v4fuoztilg6trenlmfwvna",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T22:37:37.293984Z"
+   }
+  ],
+  "next_cursor": 1
+ },
+ "receipt": null
+}
